@@ -8,7 +8,7 @@ I build small tools for things I use every day: desktop utilities, device contro
 
 - [Lyricsinwall](https://github.com/Xserio617/Lyricsinwall): synced lyrics of the playing song, written onto the Windows desktop (Rust)
 - [spotify-ble-remote](https://github.com/Xserio617/spotify-ble-remote): a Bluetooth LE remote for Spotify (Rust, work in progress)
-- [Buds3-Controller](https://github.com/Xserio617/Buds3-Controller): a cross-platform control panel for Galaxy Buds 3 (Flutter)
+- [Create: Copperlogic](https://github.com/Xserio617/create-copperlogic): a Minecraft addon for Create with circuit boards, electricity and computers you build yourself (Java)
 
 **Mostly writing**
 
