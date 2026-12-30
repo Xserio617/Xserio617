@@ -1,4 +1,5 @@
-<a href="https://gitscout.io/u/Xserio617"><img src="https://gitscout.io/badge/Xserio617.png" alt="Gitscout card of Xserio617" width="220" align="right" /></a>
+<img width="640" height="960" alt="image" src="https://github.com/user-attachments/assets/1ba12716-d46b-4dac-8273-6fbe09784810" />
+
 
 ### Hi, I'm Xserio617
 
