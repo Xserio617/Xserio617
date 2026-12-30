@@ -1,4 +1,4 @@
-<img width="640" height="960" alt="image" src="https://github.com/user-attachments/assets/1ba12716-d46b-4dac-8273-6fbe09784810" />
+<img width="280" alt="Xserio617 GitScout card" src="https://github.com/user-attachments/assets/1ba12716-d46b-4dac-8273-6fbe09784810" />
 
 
 ### Hi, I'm Xserio617
