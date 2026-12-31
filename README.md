@@ -3,6 +3,8 @@
 
 ### Hi, I'm Xserio617
 
+[![Gitscout](https://gitscout.io/badge/Xserio617.svg?type=pixel)](https://gitscout.io/u/Xserio617)
+
 I build small tools for things I use every day: desktop utilities, device controllers, mods and bots.
 
 **Working on now**
