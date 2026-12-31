@@ -1,6 +1,6 @@
-### Hi, I'm Xserio617
+<a href="https://gitscout.io/u/Xserio617"><img align="left" width="240" alt="Gitscout" src="https://gitscout.io/badge/Xserio617.svg?type=pixel"></a>
 
-[![Gitscout](https://gitscout.io/badge/Xserio617.svg?type=pixel)](https://gitscout.io/u/Xserio617)
+### Hi, I'm Xserio617
 
 I build small tools for things I use every day: desktop utilities, device controllers, mods and bots.
 
