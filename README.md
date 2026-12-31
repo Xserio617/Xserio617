@@ -1,6 +1,3 @@
-<img align="left" width="280" alt="Xserio617 GitScout card" src="https://github.com/user-attachments/assets/1ba12716-d46b-4dac-8273-6fbe09784810" />
-
-
 ### Hi, I'm Xserio617
 
 [![Gitscout](https://gitscout.io/badge/Xserio617.svg?type=pixel)](https://gitscout.io/u/Xserio617)
